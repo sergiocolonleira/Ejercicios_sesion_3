@@ -26,7 +26,7 @@ public class Ejercicios_sesion3 {
         EDAD = scanner.nextInt(); //Me permite leer la siguiente línea, es Int, por tanto debe de ser un entero. También guarda la variable
 
         System.out.println("Número de entrenamientos ");//Gestionar errores en tema números x letrás y demás.
-        NUMERO_ENTRENAMIENTOS = scanner.nextInt();
+        NUMERO_ENTRENAMIENTOS = scanner.nextInt(); //
 
         System.out.println("Autorización médica? si/no ");
         String respuesta = scanner.next();
